@@ -184,6 +184,7 @@ def setup_android_sdk():
             Path.home() / "Library/Android/sdk",
             Path.home() / "Android/Sdk",
             Path("/opt/android-sdk"),
+            Path("C:\Users\phil\AppData\Local\Android\Sdk"),
         ]
         for path in possible_paths:
             if path.exists():
